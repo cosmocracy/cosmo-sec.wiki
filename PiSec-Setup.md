@@ -22,3 +22,4 @@ dpkg -i teamviewer-host_armhf.deb
     # or:
     # sudo teamviewer setup # setup via CLI
 ```
+- Installed raspi-config by running an [install script](https://raw.githubusercontent.com/snubbegbg/install_raspi-config/master/install.sh)
