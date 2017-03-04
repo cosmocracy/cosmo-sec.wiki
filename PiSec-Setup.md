@@ -10,3 +10,15 @@ dpkg-reconfigure openssh-server
 service ssh restart
 ```
 - Reset root password (```passwd```)
+- Download and install TeamViewer:
+```bash
+wget http://download.teamviewer.com/download/linux/version_11x/teamviewer-host_armhf.deb
+apt-get update
+apt-get install libqt5gui5 libqt5qml5 libqt5quick5 libqt5webkit5 libqt5qml5 libqt5core5a qml-module-qtquick-controls qml-module-qtquick2 libqt5widgets5
+apt-get -f install
+dpkg -i teamviewer-host_armhf.deb
+    #  then either:
+    # teamviewer # start interactive session (GUI)
+    # or:
+    # sudo teamviewer setup # setup via CLI
+```
