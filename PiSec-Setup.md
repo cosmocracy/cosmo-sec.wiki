@@ -23,3 +23,7 @@ dpkg -i teamviewer-host_armhf.deb
     # sudo teamviewer setup # setup via CLI
 ```
 - Installed raspi-config by running an [install script](https://raw.githubusercontent.com/snubbegbg/install_raspi-config/master/install.sh)
+- Try again...
+http://raspberrypi.stackexchange.com/questions/46520/expand-file-system-kali-linux-on-sd-card-of-16gb
+- Install extra packages
+http://www.goattack.com/2016/01/16/kali-linux-metapackages-getting-the-missing-tools-properly/
